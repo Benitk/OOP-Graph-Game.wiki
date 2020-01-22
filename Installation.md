@@ -10,7 +10,7 @@ For add jar to eclipse Project please do:
 5. Select the jar file from the required folder
 6. Click and Apply and Ok
 
-To start the game create new object class to MyGameGUI as shown here
+#### To start the game create new object class to MyGameGUI as shown here
       `	MyGameGUI game = new MyGameGUI();`
 --- 
 we also include executable jar - just click and the game will open.
