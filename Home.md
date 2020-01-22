@@ -15,7 +15,7 @@ There are two modes of game:
 
 In the end of any game there is an option to export the game in to an KML file.
 
-<a href="https://ibb.co/Fn1sKfk"><img src="https://i.ibb.co/kMT3xrV/auto-game.png" alt="auto-game" border="0"></a>
+<a href="https://ibb.co/G2d0bPQ"><img src="https://i.ibb.co/swg2M39/Annotation-2020-01-22-171756.png" alt="Annotation-2020-01-22-171756" border="0"></a>
 ---
 #### Our Automatic player best scores is:
 ---
