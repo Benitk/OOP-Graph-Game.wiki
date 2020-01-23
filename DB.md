@@ -1,6 +1,6 @@
 this class can read from SQL database .
 
-*function*
+***function***
 
 _public static void myscore(int id)-_ this function update my score ,my total count of games, and my level.
 
